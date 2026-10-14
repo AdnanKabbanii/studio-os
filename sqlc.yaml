@@ -1,0 +1,99 @@
+version: "2"
+sql:
+  - engine: postgresql
+    schema: migrations
+    queries: internal/store/queries
+    gen:
+      go:
+        package: store
+        out: internal/store
+        sql_package: pgx/v5
+        emit_json_tags: true
+        json_tags_case_style: snake
+        emit_pointers_for_null_types: true
+        emit_empty_slices: true
+        overrides:
+          - db_type: uuid
+            go_type: github.com/google/uuid.UUID
+          - db_type: uuid
+            nullable: true
+            go_type:
+              import: github.com/google/uuid
+              type: UUID
+              pointer: true
+          - db_type: timestamptz
+            go_type: time.Time
+          - db_type: timestamptz
+            nullable: true
+            go_type:
+              import: time
+              type: Time
+              pointer: true
+          - db_type: date
+            go_type: time.Time
+          - db_type: date
+            nullable: true
+            go_type:
+              import: time
+              type: Time
+              pointer: true
+          - db_type: pg_catalog.numeric
+            go_type: github.com/shopspring/decimal.Decimal
+          - db_type: pg_catalog.numeric
+            nullable: true
+            go_type:
+              import: github.com/shopspring/decimal
+              type: Decimal
+              pointer: true
+          - column: users.role
+            go_type: studioos/platform/internal/domain.Role
+          - column: users.locale
+            go_type: studioos/platform/internal/domain.Locale
+          - column: projects.code
+            go_type: studioos/platform/internal/domain.ProjectCode
+          - column: projects.status
+            go_type: studioos/platform/internal/domain.ProjectStatus
+          - column: documents.kind
+            go_type: studioos/platform/internal/domain.DocumentKind
+          - column: documents.language
+            go_type:
+              import: studioos/platform/internal/domain
+              type: Language
+              pointer: true
+          - column: llm_calls.effort
+            go_type:
+              import: studioos/platform/internal/domain
+              type: Effort
+              pointer: true
+          - column: document_versions.text_status
+            go_type: studioos/platform/internal/domain.TextStatus
+          - column: document_versions.text_unit
+            go_type:
+              import: studioos/platform/internal/domain
+              type: TextUnit
+              pointer: true
+          - column: chat_attachments.text_status
+            go_type: studioos/platform/internal/domain.TextStatus
+          - column: chat_attachments.text_unit
+            go_type:
+              import: studioos/platform/internal/domain
+              type: TextUnit
+              pointer: true
+          - column: messages.role
+            go_type: studioos/platform/internal/domain.MessageRole
+          - column: messages.status
+            go_type: studioos/platform/internal/domain.MessageStatus
+          - column: message_feedback.rating
+            go_type: studioos/platform/internal/domain.FeedbackRating
+          - column: brief_checks.status
+            go_type: studioos/platform/internal/domain.BriefCheckStatus
+          - column: brief_check_items.status
+            go_type: studioos/platform/internal/domain.BriefItemStatus
+          - column: brief_check_reviews.status
+            go_type: studioos/platform/internal/domain.BriefItemStatus
+          - column: brief_template_fields.asks
+            go_type: studioos/platform/internal/domain.BriefAsks
+          - column: assistant_versions.knowledge
+            go_type: studioos/platform/internal/domain.AssistantKnowledge
+          - column: assistant_versions.effort
+            go_type: studioos/platform/internal/domain.Effort

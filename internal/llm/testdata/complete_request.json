@@ -1,0 +1,49 @@
+{
+  "max_tokens": 1024,
+  "messages": [
+    {
+      "content": [
+        {
+          "source": {
+            "data": "PROJECT-CODE_PHASE_ASSET-TYPE_VERSION_DATE_AUTHOR.ext",
+            "media_type": "text/plain",
+            "type": "text"
+          },
+          "title": "File naming standard",
+          "cache_control": {
+            "ttl": "1h",
+            "type": "ephemeral"
+          },
+          "type": "document"
+        },
+        {
+          "source": {
+            "data": "Booth, 6x9 m.",
+            "media_type": "text/plain",
+            "type": "text"
+          },
+          "title": "Client brief",
+          "type": "document"
+        },
+        {
+          "text": "Check this brief.",
+          "type": "text"
+        }
+      ],
+      "role": "user"
+    }
+  ],
+  "model": "claude-sonnet-5-5",
+  "metadata": {
+    "user_id": "ACTOR_ID"
+  },
+  "output_config": {
+    "effort": "low"
+  },
+  "system": [
+    {
+      "text": "Reply with one word.",
+      "type": "text"
+    }
+  ]
+}

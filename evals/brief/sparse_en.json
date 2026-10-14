@@ -1,0 +1,24 @@
+{
+  "name": "Event brief, sparse, English",
+  "client": "Northwind Events",
+  "documents": [
+    {
+      "title": "Short note",
+      "text": "SYNTHETIC TEST BRIEF\n\nCan you look at a stand for the Harbour Lights Festival? We will send the rest next week."
+    }
+  ],
+  "expect": {
+    "client_name": ["missing", "unclear"],
+    "event_name": ["present"],
+    "venue": ["missing"],
+    "dates": ["missing"],
+    "audience": ["missing"],
+    "objective": ["missing", "unclear"],
+    "budget": ["missing"],
+    "deliverables": ["missing"],
+    "constraints": ["missing"],
+    "approval": ["missing"]
+  },
+  "meets_pass": false,
+  "arabic_questions": true
+}

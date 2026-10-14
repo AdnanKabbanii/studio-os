@@ -1,0 +1,8 @@
+.env
+/bin/
+*.exe
+*.test
+*.out
+internal/webui/dist/
+web/node_modules/
+/data/

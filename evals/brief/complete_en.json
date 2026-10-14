@@ -1,0 +1,23 @@
+{
+  "name": "Event brief, mostly complete, English",
+  "client": "Northwind Events",
+  "documents": [
+    {
+      "title": "Client email",
+      "text": "SYNTHETIC TEST BRIEF\n\nClient: Northwind Events. Contact: Priya Shah, Head of Marketing.\nEvent: Harbour Lights Festival, Riverside Hall, Bristol. Show days 4 to 7 June 2027; load-in on 3 June, load-out on 8 June.\nWe need a 12 by 8 metre open stand with four demo counters, a six-person meeting room and step-free access.\nAudience: operations directors from mid-size manufacturers.\nObjective: book 40 qualified meetings and demo the scheduling product.\nBudget: EUR 90,000 excluding VAT.\nDeliverables: design, build, graphics and on-site crew for the four show days.\nNo special constraints beyond the venue's 4 metre height limit.\nApproval: Priya Shah signs off the design."
+    }
+  ],
+  "expect": {
+    "client_name": ["present"],
+    "event_name": ["present"],
+    "venue": ["present"],
+    "dates": ["present"],
+    "audience": ["present"],
+    "objective": ["present"],
+    "budget": ["present"],
+    "deliverables": ["present"],
+    "constraints": ["present", "not_applicable"],
+    "approval": ["present"]
+  },
+  "meets_pass": true
+}

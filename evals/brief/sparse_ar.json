@@ -1,0 +1,21 @@
+{
+  "name": "Event brief, sparse, Arabic email",
+  "client": "Northwind Events",
+  "documents": [
+    {
+      "title": "رسالة العميل",
+      "text": "موجز تجريبي\n\nنود جناحاً في معرض أضواء الميناء بمدينة برستل خلال شهر يونيو. الميزانية حوالي 90 ألف يورو. نرسل بقية التفاصيل لاحقاً."
+    }
+  ],
+  "expect": {
+    "event_name": ["present", "unclear"],
+    "venue": ["present", "unclear"],
+    "dates": ["unclear", "missing"],
+    "budget": ["present", "unclear"],
+    "audience": ["missing"],
+    "deliverables": ["missing"],
+    "approval": ["missing"]
+  },
+  "meets_pass": false,
+  "arabic_questions": true
+}
