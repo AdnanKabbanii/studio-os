@@ -2,7 +2,7 @@
 
 The contract every coding agent works to in this repo.
 
-**Product context** lives in `../AGENTS.md`. The hard rules there are repeated in §0 because they override everything here.
+**Product context** lives in `README.md`. The hard rules in §0 override everything else here.
 
 "Claude" in this file always means **the Claude API that the product calls** — not whichever coding agent is reading this.
 
